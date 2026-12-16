@@ -1,0 +1,6 @@
+{
+  "name": "MetroPulse AI — Smart Traffic Management System",
+  "description": "Full-stack AI-powered traffic monitoring, vehicle detection, adaptive 4-way signal simulation, emergency priority, and urban analytics console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
